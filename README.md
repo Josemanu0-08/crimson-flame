@@ -1,12 +1,25 @@
-# 🔥 Crimson Flame
+# ❤️ Crimson Flame · Eye to Heart
 
-Un ojo hecho con caracteres ASCII que se transforma en un corazón carmesí, programado en **Python**
-(se ejecuta en el navegador con [PyScript](https://pyscript.net)).
+Animación hecha con caracteres ASCII y programada en **Python**
+(se ejecuta en el navegador con [PyScript](https://pyscript.net)):
 
-El ojo parpadea, sus letras viajan en espiral hasta formar un corazón que late, y vuelve a empezar. Toca la pantalla para repetir.
+1. Un ojo de iris marrón claro mira y parpadea.
+2. La cámara se mete dentro de la pupila.
+3. Suben llamas carmesí.
+4. Las llamas forman un corazón de fuego que se queda latiendo.
+5. Debajo aparece el mensaje de `mensaje.txt`, si tiene texto.
 
-- `main.py`: calcula las letras del ojo y del corazón, las empareja y anima el viaje entre las dos formas.
-- `index.html`: la página que carga Python en el navegador.
+## Cambiar el mensaje
+
+Edita `mensaje.txt` (en GitHub: abre el archivo → icono del lápiz → escribe → *Commit changes*):
+
+```
+fecha: 2026-12-27
+¡Feliz 6 meses, mi amor! ❤️
+```
+
+- Las líneas que empiezan por `#` no se muestran.
+- `fecha:` es opcional: el mensaje solo aparece a partir de ese día.
 
 ## Probarlo en tu ordenador
 
