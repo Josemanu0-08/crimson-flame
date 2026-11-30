@@ -1,6 +1,6 @@
 # 🔥 Crimson Flame
 
-Un ojo hecho con caracteres ASCII que se transforma en un corazón carmesí, programada en **Python**
+Un ojo hecho con caracteres ASCII que se transforma en un corazón carmesí, programado en **Python**
 (se ejecuta en el navegador con [PyScript](https://pyscript.net)).
 
 El ojo parpadea, sus letras viajan en espiral hasta formar un corazón que late, y vuelve a empezar. Toca la pantalla para repetir.
