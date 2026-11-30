@@ -1,0 +1,6 @@
+# Escribe aquí debajo el mensaje que saldrá bajo el corazón (puede tener varias líneas).
+# Las líneas que empiezan por # no se muestran.
+# Opcional: con una línea "fecha: AAAA-MM-DD" el mensaje solo aparece a partir de ese día.
+# Ejemplo (quita el # del principio de las dos líneas para usarlo):
+# fecha: 2026-12-27
+# ¡Feliz 6 meses, mi amor! ❤️

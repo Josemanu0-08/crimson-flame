@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Crimson Flame · Eye to Heart</title>
-  <meta name="description" content="Un ojo en ASCII que se transforma en un corazón carmesí, programado en Python.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+  <title>❤️</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
   <link rel="stylesheet" href="https://pyscript.net/releases/2024.11.1/core.css">
   <script type="module" src="https://pyscript.net/releases/2024.11.1/core.js"></script>
   <style>
-    html, body { margin: 0; height: 100%; background: #050000; overflow: hidden; color: #ff4d5e;
-      font-family: ui-monospace, "Cascadia Mono", Consolas, "Courier New", monospace; }
+    html, body { margin: 0; height: 100%; background: #040003; overflow: hidden; }
     canvas { position: fixed; inset: 0; display: block; }
-    #title { position: fixed; top: 18px; left: 0; right: 0; text-align: center; z-index: 2; pointer-events: none;
-      font-weight: 700; letter-spacing: .35em; font-size: clamp(1rem, 3.4vw, 1.6rem); color: #ff2a45;
-      text-shadow: 0 0 10px rgba(220,20,60,.9), 0 0 28px rgba(220,20,60,.6); }
-    #title small { display: block; margin-top: 6px; font-size: .5em; letter-spacing: .25em; color: #9e2a35;
-      text-shadow: none; }
-    #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #dc143c; letter-spacing: .2em; }
+    #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #8a1a2c;
+      font: 600 14px ui-monospace, Consolas, monospace; letter-spacing: .2em; }
+    #msg { position: fixed; left: 16px; right: 16px; top: 75%; z-index: 2; text-align: center;
+      white-space: pre-line; pointer-events: none; opacity: 0; transform: translateY(10px);
+      transition: opacity 1.6s ease, transform 1.6s ease;
+      font: 700 clamp(1.15rem, 4.6vw, 2.2rem)/1.3 Georgia, "Times New Roman", serif; color: #fff4f6;
+      text-shadow: 0 0 8px rgba(255,255,255,.7), 0 0 22px rgba(220,20,60,.95), 0 0 44px rgba(220,20,60,.6); }
+    #msg.show { opacity: 1; transform: none; }
   </style>
 </head>
 <body>
-  <div id="loading">encendiendo python…</div>
+  <div id="loading">· · ·</div>
   <canvas id="c"></canvas>
-  <div id="title">CRIMSON FLAME<small>eye to heart · toca para repetir</small></div>
-  <script type="mpy" src="./main.py"></script>
+  <div id="msg"></div>
+  <script type="mpy" src="./main.py" config='{"files": {"./mensaje.txt": ""}}'></script>
 </body>
 </html>
